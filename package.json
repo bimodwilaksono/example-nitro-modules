@@ -18,7 +18,7 @@
     "react-native": "0.83.2",
     "react-native-nitro-modules": "^0.33.9",
     "react-native-safe-area-context": "^5.5.2",
-    "react-native-my-awesome-module": "file:./packages/react-native-my-awesome-module"
+    "react-native-my-awesome-module": "workspace:*"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
